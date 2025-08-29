@@ -1,0 +1,11 @@
+h1{
+    color: green;
+}
+button{
+    background-color: blue;
+    color:white;
+    border: 5px solid black;
+}
+body{
+    background: linear-gradient( orange 0%,  purple 100%)
+}
